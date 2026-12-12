@@ -1,6 +1,6 @@
 {
     "packName":  "Monoverse",
-    "packVersion":  "2026.12.12-1222",
+    "packVersion":  "2026.12.12-1314",
     "removeUnlisted":  true,
     "mods":  [
                  {
@@ -27,6 +27,11 @@
                      "file":  "armourersworkshop-fabric-1.21.1-3.4.0-beta.3.jar",
                      "sha256":  "05fa596eb0e3e3c51516dfb6f818d18ce2d2c0a302e030f5dd1355690fe9a5c3",
                      "size":  6841571
+                 },
+                 {
+                     "file":  "ash_pikachu_true_form-1.0.1.jar",
+                     "sha256":  "2e0604b0bf555fa84709a003fe63496b343f49b6dde288a76274bbf2833a77f0",
+                     "size":  7314016
                  },
                  {
                      "file":  "asymmetricbattles-fabric-1.5.5-1.21.1.jar",
@@ -62,6 +67,11 @@
                      "file":  "Camerapture-1.10.12+mc1.21.1-fabric.jar",
                      "sha256":  "54e87ca8d809ed7bdecad5c476233f606b666fb7dc83b1a678071c41cff7ceda",
                      "size":  1978478
+                 },
+                 {
+                     "file":  "capturexp-fabric-1.8.4-1.3.0.jar",
+                     "sha256":  "24ee134719aebdeb9eed2fecb142a323e28b261c7a837b7a927d90d5e0ec80de",
+                     "size":  23382
                  },
                  {
                      "file":  "catchindicator-fabric-3.2.jar",
@@ -164,6 +174,11 @@
                      "size":  2977527
                  },
                  {
+                     "file":  "cobblemonraiddens-fabric-0.14.6-1.21.1.jar",
+                     "sha256":  "9f54a984d005be4ba92fbb17492f49ab9be606b7dbb6e90f26cbcca607ac767f",
+                     "size":  2981874
+                 },
+                 {
                      "file":  "cobblemon-raid-icons-fabric-3.0.0.jar",
                      "sha256":  "0db92597bd057637ba1a591f8ee33b96b01064cd80025ed330c186e2b129f2d3",
                      "size":  508900
@@ -194,6 +209,11 @@
                      "size":  3011801
                  },
                  {
+                     "file":  "cobblesendout-1.0.jar",
+                     "sha256":  "95986e3b7222199e63e5b69601681def77a301775022330c26f3bad572647606",
+                     "size":  1695981
+                 },
+                 {
                      "file":  "Controlling-fabric-1.21.1-19.0.7.jar",
                      "sha256":  "152fae24e4a1fccf11f27c2feddba113a81592f24f016736b5fbecf63fd69ad4",
                      "size":  83680
@@ -219,6 +239,11 @@
                      "size":  8344584
                  },
                  {
+                     "file":  "fancymenu_fabric_3.11.1_MC_1.21.1.jar",
+                     "sha256":  "238d82b4b3ecd096c9304d18943360c29f6bff0a1b49c6ec140e5bde3b4b0d25",
+                     "size":  38544780
+                 },
+                 {
                      "file":  "FarmersDelight-1.21.1-3.3.6+refabricated.jar",
                      "sha256":  "c719a1e92f1e16f953265069afa9b5d52f2119b434e1f6e0ad4d7a1e449941dc",
                      "size":  3243316
@@ -227,6 +252,11 @@
                      "file":  "fightorflight-fabric-0.11.4.jar",
                      "sha256":  "a82632cd8f295112d5e3810b0f88e5bbf89032fd67b595ae0609a7e0ee2b31bd",
                      "size":  1583537
+                 },
+                 {
+                     "file":  "figura-0.1.6+1.21.1-fabric-mc.jar",
+                     "sha256":  "7b1278cadb52507abf6645955dcf3f92ec34bf9ea4a9a665c6a98423e2668628",
+                     "size":  2568372
                  },
                  {
                      "file":  "ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
@@ -254,6 +284,11 @@
                      "size":  915981
                  },
                  {
+                     "file":  "fusionmon-0.2.3-beta.jar",
+                     "sha256":  "066819e917761c6b63083580bc3dd10a38100f56e3ce7e3bf98cf172b83436ce",
+                     "size":  408481
+                 },
+                 {
                      "file":  "geckolib-fabric-1.21.1-4.9.6.jar",
                      "sha256":  "e43820bb3e833aa04d7ceeedbb577e7d09402494920dceb1c782ad5ebb64da8b",
                      "size":  669054
@@ -269,6 +304,11 @@
                      "size":  517262
                  },
                  {
+                     "file":  "horretsextendedmega-fabric-1.7.8.jar",
+                     "sha256":  "b16d967b55ee879a8202dcbb11ebf263b45f25b7018a24b86852e9b33a131c6d",
+                     "size":  711045
+                 },
+                 {
                      "file":  "ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
                      "sha256":  "9c391f0864caf9083cac98e44b1ab6235e45fbf340efda5ba75e0a21929d05d5",
                      "size":  342235
@@ -282,6 +322,11 @@
                      "file":  "Impactor-Fabric-5.3.5+1.21.1.jar",
                      "sha256":  "02312d1b101e67f9d2a0476ad6aafabb0b4cabab787f85ecf871ffce8d59f8a9",
                      "size":  19673493
+                 },
+                 {
+                     "file":  "iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+                     "sha256":  "0ceb694040b4628bf3fa02286cfe5f0db833195669ab07f8caa4001359763eff",
+                     "size":  2791343
                  },
                  {
                      "file":  "Jade-1.21.1-Fabric-15.10.6.jar",
@@ -334,6 +379,11 @@
                      "size":  20276173
                  },
                  {
+                     "file":  "mega-mayhem-cobblemon-msd-1.1.1-1.8.4-1.21.1.jar",
+                     "sha256":  "c8391813d602c2fde9af14c74550cffb0221204f1ed1e867deaf442bed8fd2ae",
+                     "size":  1605303
+                 },
+                 {
                      "file":  "megashock-1.0.2.jar",
                      "sha256":  "32c315b2018c2d24702f344a91ec51b7241c046f7e56f209f236e6df28eabe60",
                      "size":  1299930
@@ -349,14 +399,29 @@
                      "size":  395152
                  },
                  {
+                     "file":  "midnightlib-fabric-1.10.0+1.21.1.jar",
+                     "sha256":  "1fce2e43c5deece2fd277663b01ff94ce0dc92f03041164bed1808996c13f2dd",
+                     "size":  63975
+                 },
+                 {
                      "file":  "modid-1.0.0.jar",
                      "sha256":  "c30a74a0e25bebce4742b78ee0d7cb5ccabfc9b6eee83901b216122b7639e523",
                      "size":  209531
                  },
                  {
+                     "file":  "modmenu-11.0.5.jar",
+                     "sha256":  "afa55fe4e7c48560126dbe654fa9647f141bc6ffd3ce35525b65dd65d88251b5",
+                     "size":  975846
+                 },
+                 {
                      "file":  "MouseTweaks-fabric-mc1.21-2.26.jar",
                      "sha256":  "3e9fa4800fafef616fbf1545d62f5898f55c83fbd4126ce2b48b5e0077243fc0",
                      "size":  75984
+                 },
+                 {
+                     "file":  "mushiromega-MegaShowdown-1.2.0-t.jar",
+                     "sha256":  "5a418bcb3b8f2948176a1cd3174bd23b4fba931af56143158095713a9d9d59c1",
+                     "size":  4251254
                  },
                  {
                      "file":  "MythsAndLegends-mc1.21.1-fabric-2.0.0.jar",
@@ -379,6 +444,11 @@
                      "size":  555041
                  },
                  {
+                     "file":  "placeholder-api-2.4.2+1.21.jar",
+                     "sha256":  "c0187ee299527ac7a3e0b1e83601dcdc0de631e286fe41e6be1a75958ea8e443",
+                     "size":  232325
+                 },
+                 {
                      "file":  "playerxp-fabric-1.1.2+1.21.1.jar",
                      "sha256":  "5e1ab8ff8083ffb84cb67fddac59b9333817552357a7dffde37f45ab34ec5485",
                      "size":  16893
@@ -387,6 +457,16 @@
                      "file":  "plushie_buddies-1.0.2.hotfix-1.21.1.jar",
                      "sha256":  "71bea1bae3f9023497dbce4b8e6140341af4e9fadefd66e0748138f27a135c81",
                      "size":  461048
+                 },
+                 {
+                     "file":  "poke_backpacks-fabric-1.0.2-1.21.1.jar",
+                     "sha256":  "45f7f2d4812c4d5cad0868f80c48269ae039da5828c4f1d59495f48a8e0bbbdc",
+                     "size":  727288
+                 },
+                 {
+                     "file":  "ProtectionStones-1.4.1.jar",
+                     "sha256":  "dc925ffa47b814dbde43683f538128f1706071bfc4180c8cc0955d369c4191ee",
+                     "size":  39549
                  },
                  {
                      "file":  "quantified api-omni-2.2.4.jar",
@@ -409,9 +489,24 @@
                      "size":  267864
                  },
                  {
+                     "file":  "rctmod-fabric-1.21.1-0.19.2-beta.jar",
+                     "sha256":  "2e3d2c61012900fcf5a957e29676269958facca593debc7a9e095138546acb0a",
+                     "size":  6807725
+                 },
+                 {
                      "file":  "refurbished_furniture-fabric-1.21.1-1.0.22.jar",
                      "sha256":  "ccf5a4b585c41b9e629aedceb269e01b7488708f5440351e4a6862903dfe8ef4",
                      "size":  6965259
+                 },
+                 {
+                     "file":  "repurposed_structures-7.5.22+1.21.1-fabric.jar",
+                     "sha256":  "a029476f4d90428e09c8631d3cee8be8c989f349800b933fa7975f145327c6e6",
+                     "size":  8203618
+                 },
+                 {
+                     "file":  "roads-n-vehicles-0.1.2+1.21.1_rodfix.jar",
+                     "sha256":  "2474e50e886ac4c2bf3ad52987fb2bb68811ef2afcd08cf400d0f4d154f932a2",
+                     "size":  5031271
                  },
                  {
                      "file":  "Searchables-fabric-1.21.1-1.0.2.jar",
@@ -429,6 +524,16 @@
                      "size":  1578370
                  },
                  {
+                     "file":  "sophisticatedbackpacks-1.21.1-3.23.4.3.106.jar",
+                     "sha256":  "bbcd0d01b204efa0d51d7426d9ff08db2d2206017782c21306c500a9c294967e",
+                     "size":  988478
+                 },
+                 {
+                     "file":  "sophisticatedcore-1.21.1-1.2.9.21.168.jar",
+                     "sha256":  "48e99847012a2319fa76b9ae9f277b675d6e60008a5e587c6b966126c092e914",
+                     "size":  2996065
+                 },
+                 {
                      "file":  "starlightfusion-fabric-1.8.0.jar",
                      "sha256":  "c95b3e17e45a8114a5f70dd2238c8a0791d3823f09078b0d09a7b361fafc9763",
                      "size":  1300094
@@ -442,6 +547,16 @@
                      "file":  "tacz-refabricated-1.0.2-neo1.2.0-hotfix2-mc1.21.1.jar",
                      "sha256":  "ffd25d06c75a847a68d72245b8d291d121e9d2fcf79577283b1e38df7ad678b5",
                      "size":  69076536
+                 },
+                 {
+                     "file":  "timcore-fabric-1.8.4-1.38.0.jar",
+                     "sha256":  "c274b5d836b439b6de1969bc33a0ef91c28d4374c3144085558967d8ea446655",
+                     "size":  345296
+                 },
+                 {
+                     "file":  "vanish-1.6.17+1.21.1.jar",
+                     "sha256":  "f0df3ee7dda263de4e80682d70db1059c5313d1277c1c8b3d4c79cc879ae7149",
+                     "size":  1236824
                  },
                  {
                      "file":  "voicechat-fabric-1.21.1-2.6.22.jar",
@@ -459,9 +574,19 @@
                      "size":  2234556
                  },
                  {
+                     "file":  "yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
+                     "sha256":  "6ab420b7d1326fc9851b96a8967504bd644da421ed6438ceb9a9d9c993a408b1",
+                     "size":  1131265
+                 },
+                 {
                      "file":  "zamega-fabric-1.8.2+1.8.2.jar",
                      "sha256":  "816bdfad0324472535202f257b0aca9171432178766860ca5842904e817e65d4",
                      "size":  896936
+                 },
+                 {
+                     "file":  "zoomify-2.15.2+1.21.1.jar",
+                     "sha256":  "6c317987df28922e227ab3ac4e39090460d99b965bcb9c8da8f9a4493b705d00",
+                     "size":  872937
                  }
              ],
     "configs":  [
