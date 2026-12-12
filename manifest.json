@@ -1,6 +1,6 @@
 {
     "packName":  "Monoverse",
-    "packVersion":  "2026.12.12-1023",
+    "packVersion":  "2026.12.12-1222",
     "removeUnlisted":  true,
     "mods":  [
                  {
@@ -130,7 +130,6 @@
                  },
                  {
                      "file":  "Cobblemon-fabric-1.8.4+1.21.1.jar",
-                     "url": "https://github.com/kullag1234-beep/monoverse-files/releases/download/mods-v1/Cobblemon-fabric-1.8.4+1.21.1.jar",
                      "sha256":  "77c4866b2e4c38afb488ed09b62ffd2729ce291dc793fca9c055c087f0b03978",
                      "size":  139966403
                  },
@@ -178,11 +177,6 @@
                      "file":  "Cobblemon-Utility+-fabric-1.8.0 NO RECIPES.jar",
                      "sha256":  "21206130b65288d4a28bc26200b9de7de9ab0fe5ea866249435d577c7582d80f",
                      "size":  161286
-                 },
-                 {
-                     "file":  "Cobblemon-Utility+-fabric-1.8.0.jar",
-                     "sha256":  "4533822d90dd738d73d61f467448de53ab77f823e906f1d94fccd9cb5d4cbf9f",
-                     "size":  180270
                  },
                  {
                      "file":  "CobblemonWikiGui-fabric-2.7.1+1.21.1.jar",
